@@ -98,6 +98,7 @@ const project = z.strictObject({
   stage: z
     .enum([
       "Planejado",
+      "Proposta",
       "Protótipo",
       "Em desenvolvimento",
       "Concluído",
