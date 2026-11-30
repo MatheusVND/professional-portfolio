@@ -1,0 +1,21 @@
+{
+  "name": "Matheus Vanderlei de Godoi",
+  "shortName": "Matheus Godoi",
+  "initials": "MG",
+  "headline": "Engenharia de Software",
+  "bio": "Engenharia de Software | Python | APIs | IA | Automação | Backend",
+  "intro": "Estudante de Engenharia de Software e Jovem Aprendiz na bp bioenergy. Tenho interesse em desenvolvimento backend, APIs e automação.",
+  "about": "No segundo período do bacharelado em Engenharia de Software, concilio os estudos com a atuação como Jovem Aprendiz na bp bioenergy. No trabalho, apoio atividades administrativas, organizo informações e utilizo planilhas, sistemas corporativos e automações simples.",
+  "interests": [
+    "Engenharia de Software",
+    "Desenvolvimento backend",
+    "APIs",
+    "Inteligência artificial",
+    "Automação",
+    "Desenvolvimento de sistemas",
+    "Bancos de dados",
+    "Segurança da informação",
+    "Geotecnologia"
+  ],
+  "photo": null
+}

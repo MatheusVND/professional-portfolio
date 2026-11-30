@@ -1,0 +1,38 @@
+[
+  {
+    "id": "aplicadas",
+    "label": "Aplicadas no trabalho",
+    "items": [
+      "Planilhas eletrônicas",
+      "Sistemas corporativos",
+      "Organização de informações",
+      "Automações simples",
+      "Apoio administrativo"
+    ]
+  },
+  {
+    "id": "basicas",
+    "label": "Conhecimentos básicos",
+    "items": ["Suporte técnico"]
+  },
+  {
+    "id": "estudo",
+    "label": "Em aprendizado",
+    "items": [
+      "Python",
+      "Linguagem C",
+      "PostgreSQL",
+      "SQL",
+      "APIs REST",
+      "Git",
+      "GitHub",
+      "Inteligência artificial",
+      "Automação",
+      "Lógica de programação",
+      "Algoritmos",
+      "Engenharia de requisitos",
+      "Documentação técnica",
+      "Segurança da informação"
+    ]
+  }
+]

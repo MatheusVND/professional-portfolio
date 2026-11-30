@@ -1,0 +1,50 @@
+[
+  {
+    "id": "bustrack",
+    "name": "BusTrack",
+    "kind": null,
+    "stage": null,
+    "visible": true,
+    "category": "Transporte e geotecnologia",
+    "objective": "Facilitar o acompanhamento de deslocamentos de transporte.",
+    "description": "Sistema de rastreamento e monitoramento de transporte, voltado a reunir informações de localização em uma única visualização.",
+    "technologies": [],
+    "links": []
+  },
+  {
+    "id": "sgp",
+    "name": "SGP – Seleção e Gestão de Pessoas",
+    "kind": "Acadêmico",
+    "stage": null,
+    "visible": true,
+    "category": "Recrutamento e seleção",
+    "objective": "Organizar as etapas de um processo seletivo.",
+    "description": "Sistema acadêmico com escopo de cadastro de candidatos e vagas, avaliação de perfil, gerenciamento de entrevistas e painel administrativo.",
+    "technologies": [],
+    "links": []
+  },
+  {
+    "id": "borges-burger",
+    "name": "Borges Burger",
+    "kind": null,
+    "stage": null,
+    "visible": true,
+    "category": "Pedidos digitais",
+    "objective": "Centralizar a consulta ao cardápio e o registro de pedidos de uma hamburgueria.",
+    "description": "Projeto de plataforma digital para pedidos de hamburgueria.",
+    "technologies": [],
+    "links": []
+  },
+  {
+    "id": "mm-delivery",
+    "name": "M&M Delivery",
+    "kind": null,
+    "stage": null,
+    "visible": true,
+    "category": "Pedidos digitais",
+    "objective": "Reunir as opções do cardápio e os pedidos de uma pizzaria em um canal digital.",
+    "description": "Projeto de plataforma digital para pedidos de pizzaria.",
+    "technologies": [],
+    "links": []
+  }
+]
