@@ -28,8 +28,10 @@ function portfolioContent(): Plugin {
   };
 }
 
+const base = process.env.PORTFOLIO_BASE || "/";
+
 export default defineConfig(({ command }) => ({
-  base: process.env.PORTFOLIO_BASE || "/",
+  base: base.endsWith("/") ? base : base + "/",
   plugins: [
     react(),
     portfolioContent(),
